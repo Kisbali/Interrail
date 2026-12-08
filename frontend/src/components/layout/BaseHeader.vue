@@ -12,8 +12,16 @@ const title = import.meta.env.VITE_APP_NAME
 
 const links = [
   {
-    label: 'Page',
-    to: '#'
+    label: 'Főoldal',
+    to:  {name : 'index'}
+  },
+  {
+    label: 'Egy országos bérletek',
+    to:  {name : 'oneCountryPasses'}
+  },
+  {
+    label: 'Globális bérletek',
+    to:  {name : 'globalPasses'}
   }
 ]
 </script>

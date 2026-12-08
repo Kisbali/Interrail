@@ -1,7 +1,6 @@
 <script setup>
 import BaseLayout from '@layouts/BaseLayout.vue'
 
-const counter = useCounter()
 </script>
 
 <template>
@@ -13,5 +12,5 @@ const counter = useCounter()
 <route lang="yaml">
 name: index
 meta:
-  title: Főoldal
+  title: Főoldal 
 </route>
