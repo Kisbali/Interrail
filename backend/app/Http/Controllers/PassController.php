@@ -14,9 +14,9 @@ class PassController extends Controller
      */
     public function index()
     {
-        $passes = Pass::all();
-
-        return PassResource::collection($passes);
+        $passes = Pass::with("prices", "prices.country");
+        
+        return PassResource::collection($passes->get());
     }
 
     /**

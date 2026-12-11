@@ -21,6 +21,7 @@ class PriceResource extends JsonResource
             "price" => $this->price,
             "travel_days" => $this->travel_days,
             "travel_months" => $this->travel_months,
+            "country" => $this->whenLoaded("country"),
         ];
     }
 }

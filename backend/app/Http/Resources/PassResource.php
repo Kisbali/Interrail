@@ -19,7 +19,8 @@ class PassResource extends JsonResource
             "name" => $this->name,
             "category" => $this->category,
             "validation_type" => $this->validation_type,
-            "age_group" => $this->age_group,       
+            "age_group" => $this->age_group,
+            "prices" => $this->whenLoaded("prices"),  
         ];
     }
 }
