@@ -2,8 +2,9 @@
 import { usePassStore } from '@stores/usePass';
 import PassCard from '@components/PassCard.vue';
 import BaseLayout from '@layouts/BaseLayout.vue'
+import { usePriceStore } from '@stores/usePrice';
 
-const passStore = usePassStore();
+const priceStore = usePriceStore();
 
 </script>
 
@@ -11,9 +12,9 @@ const passStore = usePassStore();
   <BaseLayout>
     <main>
         <h1 class="text-6xl my-10">Globális jegyek</h1>
-        <div v-for="pass in passStore.globalPasses">
-            <PassCard :pass="pass"></PassCard>
-        </div>
+        <div v-for="price in priceStore.prices">
+            <PassCard pass="price"></PassCard>
+          </div>
     </main>
   </BaseLayout>
 </template>

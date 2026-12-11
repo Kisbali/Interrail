@@ -32,6 +32,7 @@ class PassController extends Controller
      */
     public function show(Pass $pass)
     {
+        $pass->load("prices", "prices.country");
         return new PassResource($pass);
     }
 
