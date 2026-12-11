@@ -5,7 +5,11 @@ import BaseLayout from '@layouts/BaseLayout.vue'
 
 <template>
   <BaseLayout>
-    <h1 class="text-6xl my-10">Hello!</h1>
+    <main class="w-[70%] mx-auto bg-green-500 flex justify-center items-center">
+      <h1 class="text-6xl my-10 text-center">
+          Welcome, to Interrail!
+      </h1>
+    </main>
   </BaseLayout>
 </template>
 
