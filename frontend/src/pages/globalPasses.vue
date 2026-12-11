@@ -10,7 +10,7 @@ const passStore = usePassStore();
 <template>
   <BaseLayout>
     <main>
-        <h1 class="text-6xl my-10">Hello!</h1>
+        <h1 class="text-6xl my-10">Globális jegyek</h1>
         <div v-for="pass in passStore.globalPasses">
             <PassCard :pass="pass"></PassCard>
         </div>

@@ -5,7 +5,7 @@ import BaseLayout from '@layouts/BaseLayout.vue'
 
 <template>
   <BaseLayout>
-    <h1 class="text-6xl my-10">Hello!</h1>
+    <h1 class="text-6xl my-10">Egyországos jegyek</h1>
   </BaseLayout>
 </template>
 
